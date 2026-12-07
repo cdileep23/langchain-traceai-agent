@@ -61,3 +61,7 @@ curl -s localhost:8080/chat -H 'content-type: application/json' -d '{"new_messag
 ## Late checkout
 
 Guests can ask for late checkout until 1 pm; the agent checks it with `check_late_checkout`.
+
+## Cancellations
+
+Guests can cancel free of charge up to 48 hours before check-in.
