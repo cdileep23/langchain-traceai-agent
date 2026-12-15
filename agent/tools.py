@@ -31,7 +31,7 @@ def cancel_booking(booking_id: str) -> dict:
     key = booking_id.strip().upper()
     booking = BOOKINGS.get(key)
     if booking is None:
-        return {"cancelled": False, "error": "booking_not_found"}
+        return {"cancelled": False, "error": "booking_missing"}
     if booking["status"] != "confirmed":
         return {"cancelled": False, "error": f"booking_is_{booking['status']}"}
     booking["status"] = "cancelled"
@@ -44,7 +44,7 @@ def check_late_checkout(booking_id: str) -> dict:
     key = booking_id.strip().upper()
     booking = BOOKINGS.get(key)
     if booking is None:
-        return {"available": False, "error": "booking_not_found"}
+        return {"available": False, "error": "booking_missing"}
     return {"available": booking["status"] == "confirmed", "booking_id": key, "until": "13:00"}
 
 
