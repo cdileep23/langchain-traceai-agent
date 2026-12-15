@@ -65,3 +65,5 @@ Guests can ask for late checkout until 1 pm; the agent checks it with `check_lat
 ## Cancellations
 
 Guests can cancel free of charge up to 48 hours before check-in.
+
+Local test note 1797332519
